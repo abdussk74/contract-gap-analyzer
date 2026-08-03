@@ -1,0 +1,43 @@
+PURCHASE ORDER
+PO Number:    PO-2024-ALP-00847
+Issue Date:   March 15, 2024
+Buyer:        Acme Corp Procurement — ERP Division
+Supplier:     Alpha Systems Ltd, Vendor ID: ALPH-0042
+
+════════════════════════════════════════════════════════════
+LINE ITEMS
+════════════════════════════════════════════════════════════
+
+Line  SKU              Description                    Qty       Unit Price    Line Total
+───────────────────────────────────────────────────────────────────────────────────────
+001   ALP-SEAT-ENT    Enterprise Seat License         850       $380.00/mo    $323,000.00
+002   ALP-API-BASE    Base API Quota (5M calls/mo)      1       $0.00         $0.00
+003   ALP-API-OVER    API Overage                  23,700,000   $0.004/call   $94,800.00
+004   ALP-STOR-TB     Cloud Storage (89 TB)            89       $0.15/GB      $13,350.00
+005   ALP-SUPP-P1     Priority Support Tier 1           1       $8,500.00/mo  $8,500.00
+
+                                             ─────────────────────────
+                                             Subtotal:     $439,650.00
+                                             Tax (0%):     $0.00
+                                             Total Due:    $439,650.00
+
+════════════════════════════════════════════════════════════
+REFERENCE: PREVIOUS PERIOD
+════════════════════════════════════════════════════════════
+
+Previous PO: PO-2022-ALP-00103 (January 2022)
+  250 perpetual seats at $120.00/unit = $30,000.00/month
+  No API overage charges applicable under perpetual model
+  Storage included in license fee — no separate line item
+
+Previous monthly total: $30,000.00
+
+════════════════════════════════════════════════════════════
+APPROVAL CHAIN
+════════════════════════════════════════════════════════════
+
+Requested by:   Sarah Chen, VP Engineering
+Budget code:    ERP-MIGRATION-2024
+Status:         PENDING CFO APPROVAL (value exceeds $400,000 threshold)
+Finance note:   Significant increase in monthly vendor spend from prior period.
+                Procurement review required before payment authorisation.

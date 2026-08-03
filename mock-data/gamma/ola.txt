@@ -1,0 +1,71 @@
+SERVICE LEVEL AGREEMENT — PROFESSIONAL SERVICES
+Agreement Reference: PSA-SLA-GAMMA-2024
+Service: ERP Consulting & Implementation Services
+Provider: Gamma Consulting Group  |  Client: Acme Corp
+
+════════════════════════════════════════════════════════════
+SECTION A — DELIVERY COMMITMENTS
+════════════════════════════════════════════════════════════
+
+A1. Deliverable Quality
+    All deliverables reviewed by Principal Consultant before submission.
+    Client acceptance period: 10 business days per deliverable.
+    Rework cycles included: up to 2 revisions per deliverable.
+    Third revision onwards: billed at standard hourly rates.
+
+A2. Resource Availability
+    Named resources guaranteed for duration of the SOW.
+    Substitution policy: 15-day advance notice required.
+    Equivalent or higher grade replacement guaranteed.
+    Client approval required for Principal-level substitutions.
+
+A3. Milestone Commitments
+    Phase 2 go-live target: June 30, 2024
+    Milestone penalty: 2% reduction in final invoice per week delayed
+    Delay caused by Client: exempts Consultant from penalty clause
+    Force majeure: Standard exclusions apply
+
+════════════════════════════════════════════════════════════
+SECTION B — RESPONSE & ESCALATION
+════════════════════════════════════════════════════════════
+
+B1. Communication Standards
+    Email response:          Within 4 business hours
+    Issue escalation (P1):   1 hour to Programme Director
+    Issue escalation (P2):   4 hours to Senior Manager
+    Status reports:          Weekly, every Monday by 10:00 AM
+
+B2. Escalation Path
+    Level 1: Project Manager (Gamma)
+    Level 2: Senior Partner (Gamma)
+    Level 3: Joint Steering Committee (Client + Gamma C-suite)
+    Joint steering meeting frequency: Monthly
+
+════════════════════════════════════════════════════════════
+SECTION C — PERFORMANCE METRICS
+════════════════════════════════════════════════════════════
+
+C1. Key Performance Indicators
+    On-time deliverable rate target:  90%
+    Milestone achievement rate:       85% within original target date
+    Client satisfaction score (NPS):  Minimum 7.5/10 quarterly survey
+
+C2. Penalty / Incentive Structure
+    Below 80% on-time deliverables: 5% invoice reduction
+    Milestone delay (Consultant-caused): 2% per week, maximum 10%
+    Above 95% on-time rate and NPS above 9.0: 3% bonus on final milestone
+
+════════════════════════════════════════════════════════════
+SECTION D — CHANGE CONTROL
+════════════════════════════════════════════════════════════
+
+Any expansion of scope beyond the hours and roles defined in the active
+SOW requires a signed Change Request approved by the Client Programme
+Director and, where the incremental value exceeds $50,000, by the CFO.
+
+Consultant shall not commence work under an unapproved Change Request.
+Hours billed against an unapproved Change Request are not payable until
+written approval is obtained from the authorised Client signatory.
+
+Licensing and engagement model: Time-and-materials, unchanged from 2022.
+No subscription, retainer, or consumption-based components apply.

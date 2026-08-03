@@ -1,0 +1,61 @@
+HARDWARE WARRANTY & SUPPORT AGREEMENT
+Reference: HWSA-DELTA-ACME-2024  |  Term: 3 years from delivery date
+Provider: Delta Hardware Inc  |  Customer: Acme Corp
+
+════════════════════════════════════════════════════════════
+SECTION A — HARDWARE WARRANTY
+════════════════════════════════════════════════════════════
+
+A1. Standard Warranty Coverage
+    All units: 3-year return-to-base (RTB) warranty
+    DOA coverage: 30-day advance replacement (next business day)
+    Accidental damage: Not covered under standard warranty
+    Extended coverage: Optional on-site next-business-day available
+
+A2. Warranty Exclusions
+    Physical damage, liquid ingress, power surge outside published specifications
+    Modifications to hardware not approved by Delta Hardware Inc
+    End-of-life components after published end-of-life date
+
+════════════════════════════════════════════════════════════
+SECTION B — SUPPORT RESPONSE TIMES
+════════════════════════════════════════════════════════════
+
+B1. Business Support Tier (Standard — included in DHI-SUPP-3Y)
+
+    Issue Type                   Response Time    Resolution Target
+    ──────────────────────────── ──────────────── ─────────────────
+    Hardware failure (P1)        4 business hours Parts shipped within
+                                                  2 business days
+    Performance degradation (P2) 8 business hours 5 business days
+    Configuration query (P3)     1 business day   5 business days
+    General enquiry (P4)         2 business days  As required
+
+B2. Premium On-site Support (Optional Upgrade)
+    24/7 on-site engineer:  +$180/unit/year
+    4-hour on-site response: P1 and P2 incidents
+    Dedicated account engineer available
+
+════════════════════════════════════════════════════════════
+SECTION C — AVAILABILITY & RECOVERY
+════════════════════════════════════════════════════════════
+
+C1. Hardware Recovery Targets (Standard Support)
+    DOA replacement dispatch:  Next business day
+    Parts delivery (standard): 2 business days
+    On-site response (if contracted): 4 hours
+
+C2. Spare Parts Inventory
+    Delta commits to holding spare parts for all purchased SKUs
+    for a minimum of 5 years post end-of-sale date.
+    Customer may purchase strategic spares at 10% discount.
+
+════════════════════════════════════════════════════════════
+SECTION D — COMMERCIAL MODEL
+════════════════════════════════════════════════════════════
+
+Licensing model: Perpetual hardware ownership.
+No subscription, consumption-based, or per-seat pricing components.
+Support contract is renewed optionally at 3-year intervals.
+On-site premium support upgrade is available at any time upon
+written request with 30-day lead time for engineer assignment.

@@ -1,0 +1,43 @@
+PURCHASE ORDER — HARDWARE PROCUREMENT
+PO Number:    PO-2024-DEL-00156
+Issue Date:   February 12, 2024
+Buyer:        Acme Corp — IT Infrastructure, Data Centre Build Programme
+Supplier:     Delta Hardware Inc, Vendor ID: DHI-ACME-0031
+Delivery:     Acme Corp DC2 Build Site, Unit 7, Eastfield Industrial Park
+
+════════════════════════════════════════════════════════════
+LINE ITEMS
+════════════════════════════════════════════════════════════
+
+Line  Part Number     Description                     Qty    Unit Price    Line Total
+────────────────────────────────────────────────────────────────────────────────────
+001   DHI-1U-16C128   1U Compute Server (16c/128GB)    38    $4,620.00     $175,560.00
+002   DHI-2U-48B      2U Storage Server (48-bay)       18    $9,240.00     $166,320.00
+003   DHI-SW-25G      25GbE Top-of-Rack Switch         20    $3,780.00     $75,600.00
+004   DHI-RACK-42U    42U Rack with PDU + cooling      12    $2,205.00     $26,460.00
+005   DHI-SUPP-3Y     3-Year Hardware Support          88    $462.00/yr    $40,656.00
+006   DHI-INSTALL     On-site racking & cabling         1    $8,500.00     $8,500.00
+
+                                              ─────────────────────────────
+                                              Subtotal (ex tax): $493,096.00
+                                              Volume discount (9%): -$44,379.00
+                                              Net Total:         $448,717.00
+
+════════════════════════════════════════════════════════════
+REFERENCE: BASELINE PURCHASE
+════════════════════════════════════════════════════════════
+
+PO-2021-DEL-00041 (full year 2021):
+  Total units purchased: 50
+  Total spend:           $168,200.00
+
+════════════════════════════════════════════════════════════
+PROCUREMENT NOTES
+════════════════════════════════════════════════════════════
+
+Capital project:   DC2-BUILD-2024 (one-time, not recurring opex)
+Budget code:       CAPEX-INFRA-2024-DC2
+Approval status:   Board approved (exceeds $250,000 CAPEX threshold)
+Finance note:      Volume increase is project-driven. Steady-state
+                   procurement is expected to normalise to 2021 levels
+                   following data centre commissioning, targeted Q3 2024.

@@ -1,0 +1,42 @@
+PURCHASE ORDER — CLOUD SERVICES
+PO Number:    PO-2024-BET-01124
+Issue Date:   April 1, 2024
+Buyer:        Acme Corp — Cloud Centre of Excellence
+Supplier:     Beta Infrastructure Co, Account ID: ACME-BETA-7791
+
+════════════════════════════════════════════════════════════
+LINE ITEMS — MARCH 2024 ACTUALS
+════════════════════════════════════════════════════════════
+
+Line  SKU               Description                      Qty       Unit Price    Line Total
+────────────────────────────────────────────────────────────────────────────────────────────
+001   BIC-COMPUTE       vCPU-hours (compute)             9,800     $0.052        $509.60
+002   BIC-MEMORY        GB-hours (memory)                38,400    $0.0065       $249.60
+003   BIC-STORAGE       GB-month (object storage)        126,000   $0.023        $2,898.00
+004   BIC-EGRESS        Data egress (GB)                 31,000    $0.085        $2,635.00
+005   BIC-K8S-NODE      Managed K8s node-hours           34,560    $0.11         $3,801.60
+006   BIC-LB            Load balancer hours              720       $0.025        $18.00
+007   BIC-SUPPORT-BUS   Business support tier            1         $8,500.00     $8,500.00
+
+                                                   ─────────────────────────
+                                                   Daily subtotal: $18,611.80
+                                                   Monthly total:  $98,742.00
+                                                   Annual run rate: $1,184,904.00
+
+════════════════════════════════════════════════════════════
+REFERENCE: PREVIOUS PERIOD
+════════════════════════════════════════════════════════════
+
+Previous PO: PO-2021-BET-00203 (Q3 2021 baseline)
+  Total monthly spend: $3,847.00
+  Annual run rate:     $46,164.00
+
+════════════════════════════════════════════════════════════
+PROCUREMENT NOTES
+════════════════════════════════════════════════════════════
+
+Note from Cloud FinOps team:
+  - No committed use discounts active despite sustained compute growth
+  - Committed use enrolment available via Beta account team
+  - Egress volumes (31,000 GB/month) may warrant architecture review
+  - Storage at 126 TB — data tiering policy review recommended

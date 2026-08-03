@@ -1,0 +1,68 @@
+CLOUD INFRASTRUCTURE SERVICES AGREEMENT
+Parties: Acme Corp ("Customer") and Beta Infrastructure Co ("Vendor")
+Effective Date: June 1, 2021  |  Current Term: June 2024 – May 2025
+
+════════════════════════════════════════════════════════════
+SECTION 1 — SERVICE DESCRIPTION
+════════════════════════════════════════════════════════════
+
+Beta Infrastructure Co provides cloud compute, managed Kubernetes,
+object storage, and CDN services to support the Customer's ERP
+migration workloads.
+
+════════════════════════════════════════════════════════════
+SECTION 2 — PRICING & RATE CARD
+════════════════════════════════════════════════════════════
+
+2021 Baseline Rates (at contract inception):
+  Compute (vCPU-hour):   $0.048/vCPU-hour
+  Memory (GB-hour):      $0.006/GB-hour
+  Storage (GB-month):    $0.021/GB-month
+  Egress (GB):           $0.08/GB
+  Managed K8s cluster:   $0.10/hour per node
+
+2024 Rate Card (current):
+  Compute (vCPU-hour):   $0.052/vCPU-hour
+  Memory (GB-hour):      $0.0065/GB-hour
+  Storage (GB-month):    $0.023/GB-month
+  Egress (GB):           $0.085/GB
+  Managed K8s cluster:   $0.11/hour per node
+
+════════════════════════════════════════════════════════════
+SECTION 3 — CONSUMPTION HISTORY
+════════════════════════════════════════════════════════════
+
+2021 Baseline Consumption (monthly average, Q3 2021):
+  Compute:   1,200 vCPU-hours/month
+  Memory:    4,800 GB-hours/month
+  Storage:   8,000 GB
+  Egress:    500 GB/month
+  K8s nodes: 6 nodes average
+
+2024 Current Consumption (monthly average, Q1 2024):
+  Compute:   9,800 vCPU-hours/month
+  Memory:    38,400 GB-hours/month
+  Storage:   126,000 GB
+  Egress:    31,000 GB/month
+  K8s nodes: 48 nodes average
+
+Primary driver of consumption growth: ERP migration data lake build-out
+and real-time analytics expansion initiated Q3 2023.
+
+════════════════════════════════════════════════════════════
+SECTION 4 — SPEND SUMMARY
+════════════════════════════════════════════════════════════
+
+2021 Monthly Bill (Q3 2021 average): $3,847.00
+2024 Monthly Bill (Q1 2024 average): $98,742.00
+
+════════════════════════════════════════════════════════════
+SECTION 5 — VOLUME COMMITMENTS
+════════════════════════════════════════════════════════════
+
+Current arrangement: Month-to-month consumption with no committed use discounts.
+
+Beta's committed use programme offers discounts of 30–45% for 12-month
+compute commitments at contracted consumption levels. Customer has not
+enrolled in the committed use discount programme as of the date of this
+agreement. Enrolment is available upon written request with 30-day lead time.

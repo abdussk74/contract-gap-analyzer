@@ -1,0 +1,77 @@
+HARDWARE SUPPLY AGREEMENT
+Parties: Acme Corp ("Buyer") and Delta Hardware Inc ("Supplier")
+Contract Reference: HSA-DELTA-2021  |  Renewal: HSA-DELTA-2024
+Effective: January 1, 2021  |  Current Term: January 2024 – December 2026
+
+════════════════════════════════════════════════════════════
+SECTION 1 — PRODUCTS & SCOPE
+════════════════════════════════════════════════════════════
+
+Delta Hardware Inc supplies server hardware, networking equipment,
+and rack infrastructure for the Acme Corp data centre ERP migration.
+
+════════════════════════════════════════════════════════════
+SECTION 2 — PRICING
+════════════════════════════════════════════════════════════
+
+2021 Baseline Unit Prices (HSA-DELTA-2021):
+  1U Compute Server (16c/128GB):   $4,200.00/unit
+  2U Storage Server (48-bay):      $8,800.00/unit
+  25GbE Top-of-Rack Switch:        $3,600.00/unit
+  Rack (42U, power + cooling):     $2,100.00/unit
+  3-Year Hardware Support/unit:    $420.00/unit/year
+
+2024 Renewal Unit Prices (HSA-DELTA-2024):
+  1U Compute Server (16c/128GB):   $4,620.00/unit
+  2U Storage Server (48-bay):      $9,240.00/unit
+  25GbE Top-of-Rack Switch:        $3,780.00/unit
+  Rack (42U, power + cooling):     $2,205.00/unit
+  3-Year Hardware Support/unit:    $462.00/unit/year
+
+Price protection clause: Rates locked for 24 months from January 2024.
+CPI for the period January 2021 – January 2024: 8.4% (Office for National Statistics).
+
+════════════════════════════════════════════════════════════
+SECTION 3 — PROCUREMENT VOLUMES
+════════════════════════════════════════════════════════════
+
+2021 Baseline Procurement (full year, HSA-DELTA-2021):
+  Compute servers:   24 units
+  Storage servers:   8 units
+  Network switches:  12 units
+  Racks:             6 units
+  Total units:       50
+
+2024 Current Procurement (YTD through Q1 2024):
+  Compute servers:   38 units
+  Storage servers:   18 units
+  Network switches:  20 units
+  Racks:             12 units
+  Total units:       88
+
+Note: 2024 procurement is driven by the DC2-BUILD-2024 capital project
+(new data centre for ERP migration). This is a one-time capital
+procurement. Post-migration volumes are expected to return to levels
+consistent with the 2021 baseline.
+
+════════════════════════════════════════════════════════════
+SECTION 4 — CONTRACT TERMS
+════════════════════════════════════════════════════════════
+
+Payment terms: Net 60 on delivery confirmation
+Delivery lead time: 4–6 weeks standard; 8–12 weeks for custom configurations
+Warranty: 3-year return-to-base (RTB) warranty on all units
+Return policy: 30-day DOA return; 15% restocking fee on non-defective returns
+Volume discount tiers:
+  50–99 units: 3% discount
+  100–249 units: 6% discount
+  250+ units: 9% discount
+
+════════════════════════════════════════════════════════════
+SECTION 5 — LICENSING / COMMERCIAL MODEL
+════════════════════════════════════════════════════════════
+
+Licensing model: Perpetual hardware ownership. No subscription components.
+No consumption-based pricing. No software licensing fees.
+Support renewal is optional at each 3-year term boundary.
+Commercial model is unchanged from 2021.

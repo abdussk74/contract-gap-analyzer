@@ -1,0 +1,73 @@
+PROFESSIONAL SERVICES MASTER AGREEMENT
+Parties: Acme Corp ("Client") and Gamma Consulting Group ("Consultant")
+Effective Date: March 1, 2022  |  Current SOW: SOW-2024-07
+
+════════════════════════════════════════════════════════════
+SECTION 1 — SERVICES
+════════════════════════════════════════════════════════════
+
+Gamma Consulting Group provides ERP implementation consulting,
+change management, and training services for the Acme Corp SAP S/4
+migration programme.
+
+════════════════════════════════════════════════════════════
+SECTION 2 — RATE CARD & PRICING
+════════════════════════════════════════════════════════════
+
+2022 Baseline Rates (MSA v1.0, effective March 2022):
+  Principal Consultant:   $185/hour
+  Senior Consultant:      $145/hour
+  Associate Consultant:   $95/hour
+  Project Manager:        $165/hour
+  Training Specialist:    $110/hour
+
+2024 Revised Rates (SOW-2024-07, effective April 2024):
+  Principal Consultant:   $245/hour
+  Senior Consultant:      $195/hour
+  Associate Consultant:   $135/hour
+  Project Manager:        $225/hour
+  Training Specialist:    $150/hour
+
+════════════════════════════════════════════════════════════
+SECTION 3 — CONSUMPTION (HOURS BILLED)
+════════════════════════════════════════════════════════════
+
+2022 Baseline (Q2 2022 monthly average per PO-2022-GAM-00104):
+  Total hours billed per month: 480 hours
+  Headcount on-site:            4 FTE equivalent
+  Monthly billing:              $69,600.00
+
+2024 Current (Q1 2024 monthly average per PO-2024-GAM-00392):
+  Total hours billed per month: 920 hours
+  Headcount on-site:            8 FTE equivalent
+  Monthly billing:              $178,400.00
+
+Note: Hours growth is attributed to expanded SAP scope under
+SOW-2024-07 and parallel go-live streams added in Q4 2023.
+Change request CR-2024-047 (additional training workstream)
+is pending Client approval and is not yet reflected in billing.
+
+════════════════════════════════════════════════════════════
+SECTION 4 — CONTRACT TERMS
+════════════════════════════════════════════════════════════
+
+Payment terms: Net 45
+Expenses: Travel and expenses reimbursable at cost, no markup, receipts required
+IP ownership: All deliverables are owned by Client upon full payment
+Non-solicitation: 12-month post-engagement restriction on key personnel
+Liability cap: 6 months of fees paid under the applicable SOW
+Dispute resolution: Mediation first, then binding arbitration
+
+════════════════════════════════════════════════════════════
+SECTION 5 — COMPETITIVE CONTEXT
+════════════════════════════════════════════════════════════
+
+Market comparison from 2024 RFQ process:
+  Vendor X (Big 4 firm):    Blended rate approximately $285/hour
+  Vendor Y (Boutique firm): Blended rate approximately $190/hour
+  Gamma Consulting (incumbent): Blended rate approximately $194/hour
+
+Gamma's current rates are within the range returned by the 2024 RFQ.
+The pending change request CR-2024-047 has not been approved by the
+Client Programme Director and should not be actioned until sign-off
+is obtained.

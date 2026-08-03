@@ -1,0 +1,40 @@
+PURCHASE ORDER — PROFESSIONAL SERVICES
+PO Number:    PO-2024-GAM-00392
+Issue Date:   April 5, 2024
+Buyer:        Acme Corp — ERP Programme Office
+Supplier:     Gamma Consulting Group, Vendor Code: GAMMA-007
+
+════════════════════════════════════════════════════════════
+LINE ITEMS — MARCH 2024 (SOW-2024-07)
+════════════════════════════════════════════════════════════
+
+Line  Role                    Hours   Rate/hr   Line Total
+──────────────────────────────────────────────────────────
+001   Principal Consultant      160   $245.00   $39,200.00
+002   Senior Consultant         280   $195.00   $54,600.00
+003   Associate Consultant      240   $135.00   $32,400.00
+004   Project Manager           120   $225.00   $27,000.00
+005   Training Specialist       120   $150.00   $18,000.00
+006   Travel & Expenses           –       –      $7,200.00
+
+                                   ──────────────────────
+                                   Total:       $178,400.00
+
+════════════════════════════════════════════════════════════
+REFERENCE: BASELINE PERIOD
+════════════════════════════════════════════════════════════
+
+PO-2022-GAM-00104 (Q2 2022 baseline):
+  Total hours billed: 480 hours/month
+  Monthly total: $69,600.00
+
+════════════════════════════════════════════════════════════
+PROCUREMENT NOTES
+════════════════════════════════════════════════════════════
+
+Budget owner:   James Okafor, ERP Programme Director
+Approved scope: SAP S/4 Logistics + Finance go-live (Phase 2)
+Budget note:    Monthly spend is above the Phase 2 budget allocation.
+                CFO sign-off required for CR-2024-047 before additional
+                training workstream resources can be engaged.
+PO status:      Approved up to $178,400.00. CR-2024-047 pending.

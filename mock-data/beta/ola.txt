@@ -1,0 +1,68 @@
+OPERATIONAL LEVEL AGREEMENT — CLOUD INFRASTRUCTURE
+Service: Beta Infrastructure Co — Managed Cloud Platform
+OLA Reference: OLA-ACME-BIC-2024  |  Version: 2.0
+
+════════════════════════════════════════════════════════════
+SECTION A — AVAILABILITY COMMITMENTS
+════════════════════════════════════════════════════════════
+
+A1. Service Availability SLA
+    Compute (EC2-equivalent):  99.99% monthly availability
+    Object Storage:            99.999% monthly availability
+    Managed Kubernetes:        99.95% per cluster per month
+    Load Balancer:             99.99% monthly availability
+    CDN:                       99.95% monthly availability
+
+A2. Availability Credit Schedule
+    Monthly uptime < 99.99%:  10% credit on compute charges
+    Monthly uptime < 99.9%:   25% credit on compute charges
+    Monthly uptime < 99.0%:   50% credit on compute charges
+
+A3. Measurement
+    Uptime measured via Beta's public status page and API.
+    Customer may cross-verify using third-party monitoring tools.
+    Disputes resolved via agreed third-party synthetic monitoring provider.
+
+════════════════════════════════════════════════════════════
+SECTION B — INCIDENT MANAGEMENT
+════════════════════════════════════════════════════════════
+
+B1. Incident Response Times (Business Support tier)
+    P1 (service down):    15 minutes initial response
+    P2 (degraded):        1 hour initial response
+    P3 (minor impair.):   4 business hours
+    P4 (question/advice): 1 business day
+
+B2. Post-Incident Review
+    P1/P2 incidents: Root cause analysis within 5 business days
+    Remediation plan: Required within 10 business days of RCA
+    Customer entitled to written post-incident report on request
+
+B3. Recovery Time and Point Objectives
+    RTO (Managed K8s):   15 minutes (automated cluster failover)
+    RTO (Storage):       N/A — multi-zone redundant by default
+    RPO:                 15 minutes (snapshot frequency)
+
+════════════════════════════════════════════════════════════
+SECTION C — PERFORMANCE
+════════════════════════════════════════════════════════════
+
+C1. Latency SLA (within same region)
+    API control plane p99:  200ms
+    Object storage GET p99: 100ms
+    CDN edge p99:           50ms
+    Penalty: Performance credit of 5% of monthly fee if p99 is exceeded
+    for more than 1% of requests in a calendar month.
+
+C2. Throughput
+    No hard throttles on compute or storage.
+    API rate limits: 10,000 requests/second per account.
+    Auto-scaling: Available and customer-configured.
+
+════════════════════════════════════════════════════════════
+SECTION D — LICENSING & COMMERCIAL MODEL
+════════════════════════════════════════════════════════════
+
+Pricing model: Pure consumption-based billing, unchanged since June 2021.
+No subscription minimums, no per-seat components, no model changes.
+Customer is billed monthly in arrears based on metered usage.

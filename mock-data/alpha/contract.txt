@@ -1,0 +1,69 @@
+MASTER SOFTWARE LICENSE AGREEMENT
+Parties: Acme Corp ("Customer") and Alpha Systems Ltd ("Vendor")
+Effective Date: January 1, 2022  |  Renewal Date: January 1, 2024
+
+═══════════════════════════════════════════════════════════
+SECTION 1 — LICENSING MODEL
+═══════════════════════════════════════════════════════════
+
+Original Agreement (2022):
+  License Type:    Perpetual Enterprise License
+  Scope:           250 named user seats, unlimited internal use
+  Coverage:        ERP Core Module + Analytics Suite
+
+2024 Renewal — AMENDED TERMS:
+  License Type:    Annual Subscription (consumption-based metering)
+  Scope:           Per-seat PLUS per-API-call overage billing
+  Included quota:  5,000,000 API calls/month
+  Overage rate:    $0.004 per API call above 5,000,000 threshold
+  Current seats licensed: 850
+
+═══════════════════════════════════════════════════════════
+SECTION 2 — PRICING
+═══════════════════════════════════════════════════════════
+
+2022 Baseline Pricing:
+  Seat fee:        $120.00 per user per month
+  Total monthly:   $30,000.00 (250 seats)
+  Annual contract: $360,000.00
+
+2024 Renewal Pricing:
+  Seat fee:        $380.00 per user per month
+  Total monthly:   $323,000.00 (850 seats)
+  Overage (January 2024 actual): $93,480.00
+    Basis: 28,700,000 API calls billed; 5,000,000 included; 23,700,000 overage
+    Overage charge: 23,700,000 x $0.004
+  Total monthly with overage: $416,480.00
+  Annual projected: $4,997,760.00
+
+═══════════════════════════════════════════════════════════
+SECTION 3 — CONSUMPTION BASELINE
+═══════════════════════════════════════════════════════════
+
+2022 Baseline Consumption (monthly average at contract inception):
+  API calls/month:  4,200,000
+  Data processed:   12 TB/month
+  Active users:     210 of 250 seats
+
+2024 Current Consumption (monthly average, Q1 2024):
+  API calls/month:  28,700,000
+  Data processed:   89 TB/month
+  Active users:     847 of 850 seats
+
+═══════════════════════════════════════════════════════════
+SECTION 4 — PAYMENT TERMS
+═══════════════════════════════════════════════════════════
+
+Payment terms: Net 30
+Invoice frequency: Monthly
+Late payment penalty: 1.5% per month on overdue balances
+Auto-renewal: Yes, with 30-day written opt-out window prior to term end
+
+═══════════════════════════════════════════════════════════
+SECTION 5 — TERMINATION
+═══════════════════════════════════════════════════════════
+
+Vendor termination rights: 30 days written notice, any reason
+Customer termination rights: 180 days written notice
+Early termination fee: 50% of remaining contract value
+Data export window: 30 days post-termination

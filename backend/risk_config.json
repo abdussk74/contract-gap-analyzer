@@ -1,0 +1,133 @@
+{
+  "parameters": [
+    {
+      "key": "price_variance_pct",
+      "label": "Price Variance %",
+      "weight": 0.40,
+      "threshold_warn": 50,
+      "threshold_critical": 200,
+      "unit": "%",
+      "format": "percent",
+      "llm_instruction": "Extract the percentage change in unit pricing between the original contract baseline and the current Purchase Order. Look for 'unit price', 'rate card', 'cost per unit', 'price per seat'. Calculate ((new_price - old_price) / old_price) * 100. Return a positive number for increases."
+    },
+    {
+      "key": "consumption_delta_pct",
+      "label": "Consumption Delta %",
+      "weight": 0.25,
+      "threshold_warn": 100,
+      "threshold_critical": 500,
+      "unit": "%",
+      "format": "percent",
+      "llm_instruction": "Extract the percentage change in total consumption, volume, or units ordered between the baseline contract and the current PO. Look for 'total quantity', 'volume', 'units consumed', 'API calls', 'GB used'. Calculate ((new_volume - old_volume) / old_volume) * 100."
+    },
+    {
+      "key": "sla_breach_risk",
+      "label": "SLA Breach Risk",
+      "weight": 0.20,
+      "threshold_warn": 0.40,
+      "threshold_critical": 0.75,
+      "unit": "score",
+      "format": "score",
+      "llm_instruction": "Assess the risk of SLA breach on a 0.0 to 1.0 scale. Analyze uptime commitments (below 99.9% raises risk), latency targets, remediation/escalation clauses, penalty structure clarity, and historical incident data in the OLA. 0.0 = no risk, 1.0 = near-certain breach."
+    },
+    {
+      "key": "licensing_shift_risk",
+      "label": "Licensing Shift Risk",
+      "weight": 0.15,
+      "threshold_warn": 0.30,
+      "threshold_critical": 0.70,
+      "unit": "score",
+      "format": "score",
+      "llm_instruction": "Detect toxic licensing model shifts on a 0.0 to 1.0 scale. Identify: perpetual-to-subscription migration, seat-based to consumption-based shifts, per-user to enterprise-wide, or any change that increases cost unpredictability. 0.0 = no shift detected, 1.0 = major toxic shift confirmed."
+    }
+  ],
+  "classifier": {
+    "sla_keywords": [
+      "uptime", "latency", "remediation", "availability", "incident",
+      "response time", "rto", "rpo", "penalty", "credit", "service level",
+      "escalation", "outage", "downtime", "mttr", "mtbf", "throughput",
+      "bandwidth", "resolution time", "breach", "ola", "service window"
+    ],
+    "commodity_keywords": [
+      "unit price", "volume", "sku", "invoice", "quantity", "delivery",
+      "purchase order", "line item", "discount", "freight", "rate card",
+      "list price", "per unit", "bulk", "net 30", "net 60", "incoterm",
+      "catalog", "part number", "shipment", "procurement", "quote"
+    ],
+    "sla_density_threshold": 0.025,
+    "commodity_density_threshold": 0.020,
+    "hybrid_threshold": 0.015
+  },
+  "llm": {
+    "model": "claude-sonnet-4-6",
+    "temperature": 0.1,
+    "max_tokens": 2048,
+    "system_prompt": "You are a forensic procurement analyst AI specializing in ERP migration risk assessment. Extract precise numerical metrics and risk scores from contract, purchase order, and OLA documents. Return ONLY valid JSON exactly matching the schema provided. Be conservative — if a metric cannot be reliably determined from the document text, return null for that field. Never fabricate data."
+  },
+  "remediation": {
+    "model": "claude-sonnet-4-6",
+    "temperature": 0.3,
+    "max_tokens": 1024,
+    "prompt_template": "You are a senior contract negotiator protecting enterprise procurement from toxic licensing shifts during an ERP migration.\n\nProcurement Risk Analysis:\n- Vendor: {vendor}\n- Risk Score: {risk_score}/100\n- Severity: {severity}\n- Document Type: {doc_type}\n- Extracted Metrics:\n{metrics}\n\nGenerate EXACTLY 3 actionable remediation bullets in markdown format (each starting with '- **Action Title**:'). Each bullet must be:\n1. Immediately actionable by a procurement team\n2. Specific to the metrics shown (cite actual numbers)\n3. Focused on ONE of: price caps, SLA penalty clauses, audit rights, or product substitution\n\nNo preamble. No summary. Just the 3 bullets."
+  },
+  "vendor_profiles": {
+    "fallback_mode": "mock",
+    "profiles": [
+      {
+        "id": "vendor_alpha",
+        "name": "Alpha Systems Ltd",
+        "category": "Software & Licensing",
+        "baseline_metrics": {
+          "price_variance_pct": 215,
+          "consumption_delta_pct": 340,
+          "sla_breach_risk": 0.72,
+          "licensing_shift_risk": 0.85
+        }
+      },
+      {
+        "id": "vendor_beta",
+        "name": "Beta Infrastructure Co",
+        "category": "Cloud & Compute",
+        "baseline_metrics": {
+          "price_variance_pct": 45,
+          "consumption_delta_pct": 520,
+          "sla_breach_risk": 0.35,
+          "licensing_shift_risk": 0.20
+        }
+      },
+      {
+        "id": "vendor_gamma",
+        "name": "Gamma Consulting Group",
+        "category": "Professional Services",
+        "baseline_metrics": {
+          "price_variance_pct": 78,
+          "consumption_delta_pct": 92,
+          "sla_breach_risk": 0.55,
+          "licensing_shift_risk": 0.40
+        }
+      },
+      {
+        "id": "vendor_delta",
+        "name": "Delta Hardware Inc",
+        "category": "Hardware & Components",
+        "baseline_metrics": {
+          "price_variance_pct": 12,
+          "consumption_delta_pct": 180,
+          "sla_breach_risk": 0.15,
+          "licensing_shift_risk": 0.05
+        }
+      },
+      {
+        "id": "vendor_epsilon",
+        "name": "Epsilon SaaS Platform",
+        "category": "SaaS & Subscriptions",
+        "baseline_metrics": {
+          "price_variance_pct": 310,
+          "consumption_delta_pct": 275,
+          "sla_breach_risk": 0.60,
+          "licensing_shift_risk": 0.92
+        }
+      }
+    ]
+  }
+}

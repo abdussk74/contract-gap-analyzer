@@ -1,0 +1,85 @@
+OPERATIONAL LEVEL AGREEMENT (OLA)
+Service: Alpha Systems ERP Platform
+Customer: Acme Corp  |  Vendor: Alpha Systems Ltd
+OLA Version: 3.2 (Amended January 2024)  |  Supersedes: OLA v2.1 (2022)
+
+════════════════════════════════════════════════════════════
+SECTION A — AVAILABILITY & UPTIME
+════════════════════════════════════════════════════════════
+
+A1. Monthly Uptime Commitment
+    Current OLA (2024):   99.5% monthly uptime
+    Previous OLA (2022):  99.95% monthly uptime
+
+    At 99.5% uptime, allowable downtime is 3.65 hours/month.
+    At 99.95%, allowable downtime was 21.9 minutes/month.
+
+A2. Planned Maintenance Windows
+    Duration:  Up to 6 hours per month
+    Notice:    48-hour advance notification required
+    Previous requirement (2022 OLA): 7-day advance notification
+    Exclusion: Maintenance windows excluded from uptime calculation
+
+A3. Outage Definition
+    An outage is declared when service availability drops below 95%
+    for a continuous period exceeding 15 minutes.
+
+════════════════════════════════════════════════════════════
+SECTION B — INCIDENT RESPONSE & REMEDIATION
+════════════════════════════════════════════════════════════
+
+B1. Incident Classification and Response Times
+
+    Severity   2022 OLA Response   2024 OLA Response
+    ────────   ─────────────────   ─────────────────
+    P1 (Crit)  15 minutes          2 hours
+    P2 (High)  1 hour              8 hours
+    P3 (Med)   4 hours             48 hours
+    P4 (Low)   24 hours            10 business days
+
+B2. Resolution Time Objectives
+    Recovery Time Objective (RTO):  48 hours
+    Recovery Point Objective (RPO): 24 hours
+    Previous RTO (2022 OLA):        4 hours
+    Previous RPO (2022 OLA):        1 hour
+
+B3. Escalation Path
+    Level 1: Support ticket (no SLA commitment for acknowledgement)
+    Level 2: Account Manager (contacted at Vendor's discretion)
+    Level 3: No defined executive escalation path in current OLA
+
+════════════════════════════════════════════════════════════
+SECTION C — PERFORMANCE TARGETS
+════════════════════════════════════════════════════════════
+
+C1. Latency Commitments
+    API response time (p50):  200ms
+    API response time (p99):  500ms
+    Previous p99 commitment (2022 OLA): 80ms
+    Dashboard load time:      8 seconds
+    Previous dashboard commitment (2022 OLA): 2 seconds
+
+C2. Throughput
+    Concurrent users supported:  1,000
+    Previous commitment (2022):  2,500
+    API rate limit:              100 requests/second per tenant
+
+════════════════════════════════════════════════════════════
+SECTION D — SERVICE CREDITS & PENALTIES
+════════════════════════════════════════════════════════════
+
+D1. Service Credit Schedule
+    No service credit provisions defined in the 2024 OLA amendment.
+    All credit provisions present in OLA v2.1 (2022) have been removed.
+    Customer must raise billing disputes via formal arbitration process.
+
+D2. Remediation Obligations
+    Vendor is not obligated to provide written remediation plans
+    following incidents. Post-incident reports are provided at
+    Vendor's sole discretion.
+    No cure period is defined for recurring SLA breaches.
+
+D3. Audit Rights
+    Customer has no contractual right to audit Vendor's infrastructure
+    or uptime measurement methodology.
+    Vendor's internal monitoring data is treated as definitive.
